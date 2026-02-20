@@ -4,10 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ma3 home page</title>
+    <link rel="stylesheet" href="../css/home.css"> 
+
 </head>
-<body> <div>
-    <h1>Welcome to Ma3</h1>
-</div>
-    
+<body> 
+    <div class="container">
+        <h1>MA3</h1>
+        <nav >signup login  </nav>
+        <P class="description" id="description">Welcome to the MA3 home page</P>
+        <button class="navButton"
+            id="Click to view more menu options"
+            data-drawer="Ride" 
+            data-testid="wcb3-navigation-hamburger" 
+            class="css-daInXa"><svg width="16" 
+            height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M2 6h20v3H2V6Z" fill="currentColor"></path>,
+            <path d="M2 15h20v3H2v-3Z" fill="currentColor"></path></svg>
+            
+            <ul class="navMenu" id="navMenu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>    
+          </button>
+        
+        </div>
+    <script src="../js/home.js"></script>
 </body>
 </html>
